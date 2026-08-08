@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rootlogger"
+version = "0.6.3"
+description = "Hierarchical logging wrapper focused on tree output and readability"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "ks" }
+]
+keywords = ["logging", "tree", "console", "debug"]
+
+[project.urls]
+Repository = "https://github.com/kasairo/rootlogger"
+Issues = "https://github.com/kasairo/rootlogger/issues"
+
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Libraries"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["rootlogger*"]
+
+[tool.setuptools.package-data]
+rootlogger = ["README.md", "README_jp.md"]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0"
+]
