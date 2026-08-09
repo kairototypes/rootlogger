@@ -13,17 +13,16 @@ authors = [
   { name = "ks" }
 ]
 keywords = ["logging", "tree", "console", "debug"]
-
-[project.urls]
-Repository = "https://github.com/kasairo/rootlogger"
-Issues = "https://github.com/kasairo/rootlogger/issues"
-
 classifiers = [
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
   "Operating System :: OS Independent",
   "Topic :: Software Development :: Libraries"
 ]
+
+[project.urls]
+Repository = "https://github.com/kasairo/rootlogger"
+Issues = "https://github.com/kasairo/rootlogger/issues"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
