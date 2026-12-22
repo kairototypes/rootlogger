@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.4
+
+- Updated the package author and GitHub links to kairototypes.
+
 ## 0.6.3
 
 - Added `name` option to the scope decorator: `@rl.scope(name="...")` now uses the explicit scope header name.

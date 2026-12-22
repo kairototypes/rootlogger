@@ -30,7 +30,7 @@ from .core import variables
 from .core import warning
 from .core import exception
 
-__version__ = "0.6.3"
+__version__ = "0.6.4"
 
 __all__ = [
 	"LogLevel",
