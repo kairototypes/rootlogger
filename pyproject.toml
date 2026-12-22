@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [
-  { name = "ks" }
+  { name = "kairototypes" }
 ]
 keywords = ["logging", "tree", "console", "debug"]
 classifiers = [
@@ -21,8 +21,8 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/kasairo/rootlogger"
-Issues = "https://github.com/kasairo/rootlogger/issues"
+Repository = "https://github.com/kairototypes/rootlogger"
+Issues = "https://github.com/kairototypes/rootlogger/issues"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
